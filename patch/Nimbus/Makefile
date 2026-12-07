@@ -11,6 +11,9 @@ dsp/pvoc/phase_vocoder.cpp \
 dsp/pvoc/stft.cpp \
 resources.cpp \
 
+# Optimise for size: at -O2 the image overflows the 128 KB internal flash
+OPT = -Os
+
 # Library Locations
 LIBDAISY_DIR = ../../libDaisy
 DAISYSP_DIR = ../../DaisySP
